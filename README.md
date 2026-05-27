@@ -31,6 +31,7 @@ There are (currently) two nibble-script encoding options mapped out, one focused
 - alphanumeric_nibble_script_encoding
 
 ## nibble script 1: alpha_nibblescript_encoding: no-numbers
+```
 e     -> a
 o,u   -> v
 w     -> vv
@@ -42,7 +43,7 @@ x     -> k
 ' for all non-letters
 no numbers
 all lower case
-
+```
 nibble_script tally: 27 - 12 = 15, OK! 
 
 ## Steps for type-1 nibble-script (no number)
