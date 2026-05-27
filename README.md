@@ -44,7 +44,7 @@ x     -> k
 no numbers
 all lower case
 ```
-nibble_script tally: 27 - 12 = 15, OK! 
+nibble_script tally: 27 - 11 = 16, OK! 
 
 ## Steps for type-1 nibble-script (no number)
 Step 1: all lower case
