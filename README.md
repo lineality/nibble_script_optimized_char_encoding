@@ -8,6 +8,7 @@
 Mostly-read-able-ish but highly irritating character sets that are a subset of ASCII, for compressing text to two characters per byte, possibly useful as a way to study/teach such topics as:
 - character encoding
 - vowel-frequency analysis
+- optimization
 
 You might claim that Nibble babble boggles, and you nnight'ba'right.
 
