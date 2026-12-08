@@ -5,7 +5,9 @@
 
 ## nibble_script_optimized_char_encoding  -> An Annoying Script!
 
-A mostly-read-able-ish but highly irritating Mini-ASCII character set to make vowel-frequency analysis mildly more difficult, and to compress text to two characters per byte.
+Mostly-read-able-ish but highly irritating character sets that are a subset of ASCII, for compressing text to two characters per byte, possibly useful as a way to study/teach such topics as:
+- character encoding
+- vowel-frequency analysis
 
 You might claim that Nibble babble boggles, and you nnight'ba'right.
 
